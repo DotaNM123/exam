@@ -29,7 +29,7 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | 4 / 6 |
+| 0. Préparation | 6 / 6 |
 | 1. Conception de la base | / 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
@@ -45,12 +45,12 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [X] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [X] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [X] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
-| [X] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| [X] | Dépôt Git créé et partagé avec l'enseignant | | termine | |
+| [X] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | termine | |
+| [X] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | termine | |
+| [X] | Connexion à la base configurée et testée | | termine | |
+| [X] | Répartition des tâches entre les deux membres du binôme | | termine | |
+| [X] | Lecture complète du sujet et liste des questions au besoin | | termine | |
 
 ## 1. Conception de la base de données
 
@@ -59,7 +59,7 @@
 | [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
 | [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
 | [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [X] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | table(1) livraison|
+| [X] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | table(1) livraison comporte depots et livraison|
 | [X] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
 | [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
 | [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
