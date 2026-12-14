@@ -15,15 +15,15 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : nom, prénom | |
-| Étudiant 1 : numéro étudiant | |
-| Étudiant 1 : user Git | |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
-| Étudiant 2 : user Git | |
-| SGBD choisi (MySQL ou PostgreSQL) | |
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Étudiant 1 : nom, prénom | RANDRIANARIFERAHAJA Njehy Mitony Valiantsoa Emilhillary|
+| Étudiant 1 : numéro étudiant |ETU004880 |
+| Étudiant 1 : user Git | DotaNM123|
+| Étudiant 2 : nom, prénom | RATOVOARIMONJA Manase|
+| Étudiant 2 : numéro étudiant | ETU004650|
+| Étudiant 2 : user Git | Manasedev|
+| SGBD choisi (MySQL ou PostgreSQL) | Mysql|
+| Lien du dépôt Git | https://github.com/DotaNM123/exam/|
+| Date de dernière mise à jour | 14-decembre-2026|
 
 ## Avancement global
 
